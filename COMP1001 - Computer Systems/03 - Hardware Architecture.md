@@ -75,7 +75,7 @@ The **ALU** carries out ***logic operations*** (comparisons) and ***arithmetic o
 1) Which operation to perform
 2) Where the input data is
 3) Where to store ouput
-4) All above provided by **control unit**
+4) All above provided by the **Control Unit**
 
 **The ALU performs:**
 1) Integer arithmetic operations
@@ -94,6 +94,18 @@ The **ALU** carries out ***logic operations*** (comparisons) and ***arithmetic o
 ALUs can often handle multiplcation of integer values, since the result is an integer. But they do not typically perform division operations due to floating point results. The **floating-point unit** (FPU) performs operations on float point values.
 
 Modern CPUs may have separate units to perform multiplication faster.
+
+
+**Arithmetic Shift:**
+
+When shifting to the right, the leftmost bit (the vacant MSB -- Most Significant Bit/Byte) is filled with the value of the previous MSB
+- ideal for signed two's complement
+
+**Logical Shift**:
+
+The vacant bits are filled with zero
+- the logical and arithmetic left-shifts are exactly the same
+- ideal for unsigned binary numbers
 
 
 ### Control Unit:
@@ -218,19 +230,31 @@ These registers store bits that indicate the state of the processor and results 
 
 ### Clock:     
 
-Every 
+The clock measures the frequency at which the CPU executes instructions in hertz (MHz, GHz), a clock at 3.5GHz performs 3.5-billion cycles per second
 
+![[Clock-Tick.png|Clock-Tick.webp]]
+`CPU Freq = 1 / clock period`
+
+The beginning of each cycle is when the clock goes from 0 to 1. All timing are measured in terms of the clock cycles, e.g an addition needs two cycles. A 1GHz clock speed means the processor executes 1-billion cycles per second; this translates to a single cycle lasting 1 nanosecond (10<sup>-9</sup> seconds)
+
+A typical modern system now has many different clocks running at different (but related) speeds for different use cases, e.g system (memory) bus, L2 cache  bus, PCI bus
 
 ### Buses:
-
-
-### Clock:
 
 
 
 
 ## -- Main Memory --
 
+The main memory, commonly known as **RAM** (Random Access Memory) is a high-speed, volatile memory component meaning it needs continous power to retain data. It is used to store current data being used by the processor. It acts as a rapid bridge between the processor and long-term storage devices like HDDs and SSDs. It consists of memory cells (storage units) of a fixed size; each cell has an address associated with it.
+
+
+Key Characteristics:
+
+- **Volatile**: it is volatile memory meaning it loses any stored data when it has no power
+- **Direct Access**: the CPU can directly and quickly read from or write to any location in memory
+- **Function**: it stores the OS kernel, active application code and working data to ensure efficient multitasking
+- **Types**: common technologies include **DRAM** (Dynamic RAM) for general system memory and **SRAM** (Static RAM) for high-speed CPU caches, along with **ROM** (Read-Only Memory)
 
 
 ## -- Main Memory ↔ CPU --

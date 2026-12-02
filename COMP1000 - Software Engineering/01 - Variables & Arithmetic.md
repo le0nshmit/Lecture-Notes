@@ -45,12 +45,13 @@ You can assign multiple variables to the same starting value:
 **Implicit Casting:** compiler automatically converts data types
 
 	int x = 10
-	float y = x;
+	float y = x; 10.0000
 
 **Explicit Casting:** manually  converting data type
 
 	float result = static_cast<float>(x) / 3;
 
+	10.000 / 3 = 3.33333
 
 
 

@@ -1,7 +1,5 @@
 
 
-
-
 ## -- Why Is It Important? --
 
 This phase ensures the development team clearly undersatnds what the software should achieve with the specific conditions met. This means gathering and analyzing requirements at the start of the project to help avoid misunderstanding and reduces the likelihood of costly changes later.
