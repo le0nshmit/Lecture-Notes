@@ -1,14 +1,13 @@
 ## Content:
 
-1) Basics
-2) Positional Numbering Systems
+1) Positional Numbering Systems
 	- Decimal System
 	- Binary System
 	- Octal System
 	- Hexadecimal System
-3) General Case
-4) Binary Addition 
-5) Binary Multiplication
+2) General Case
+3) Binary Addition 
+4) Binary Multiplication
 
 
 ## -- Positional Numbering Systems --
@@ -28,7 +27,7 @@ Each numbering system can be provided as a subscript, for example (10<sub>2</sub
 
 ## -- Decimal System --
 
-The ***Binary System*** is base-10 which means it has digits 0-9, this is the common numbering system as we have ten fingers, allowing us to easily work with this system. 
+The ***Decimal System*** is base-10 which means it has digits 0-9, this is the common numbering system as we have ten fingers, allowing us to easily work with this system. 
 
 Decimal values are represented by a subscript of 10.
 
